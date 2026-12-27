@@ -87,3 +87,6 @@ The system generates relevant movie
 recommendations by combining semantic similarity
 with movie quality ratings, providing an
 interactive and user-friendly search experience.
+
+University of Economics – The University of Danang
+Academic team project – May 2026
